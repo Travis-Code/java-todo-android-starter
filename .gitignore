@@ -1,0 +1,18 @@
+# Java
+*.class
+out/
+
+# Gradle
+.gradle/
+build/
+**/build/
+
+# Android Studio
+.idea/
+*.iml
+local.properties
+captures/
+.cxx/
+
+# macOS
+.DS_Store
